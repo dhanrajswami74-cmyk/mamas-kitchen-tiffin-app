@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mama's Kitchen, Kolhapur — Home-Style Tiffin Service | Meals from ₹46</title>
-<meta name="description" content="Mama's Kitchen (Mess), Kolhapur — vegetarian and non-vegetarian home-style tiffin service. Meals starting at ₹46. Daily, weekly and monthly plans. Serving Tarabai Park, Kadamwadi, Kasaba Bawada, Ruikar Colony and nearby areas. Order on WhatsApp: 075585 32993.">
+<title>Mama's Kitchen, Kolhapur — Premium Home-Style Tiffin | ₹3,000–₹4,000/month</title>
+<meta name="description" content="Mama's Kitchen (Mess), Kolhapur — premium home-style tiffin for office professionals and students. Standard ₹3,000/month and Premium ₹4,000/month, two meals a day, veg and non-veg options with Wednesday chicken, Friday anda biryani and Saturday specials. Serving Alexa Park, Sayaji Hotel, DYP City, Tarabai Park, Kadamwadi, Kasaba Bawada and Ruikar Colony. Order on WhatsApp: 075585 32993.">
 <meta name="keywords" content="tiffin service Kolhapur, mess Kolhapur, home-style food Kolhapur, Mama's Kitchen Kolhapur, monthly tiffin Kolhapur">
 <meta property="og:title" content="Mama's Kitchen, Kolhapur — Home-Style Tiffin Service">
-<meta property="og:description" content="Vegetarian and non-vegetarian home-style tiffin. Meals starting at ₹46. Daily, weekly and monthly plans. Rated 4.7/5 on Google.">
+<meta property="og:description" content="Premium home-style tiffin in Kolhapur. Standard ₹3,000/month, Premium ₹4,000/month, two meals a day. Rated 4.7/5 on Google.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mamaskitchenkolhapur.in/">
 <meta name="twitter:card" content="summary">
@@ -24,7 +24,7 @@
   "email": "hello@mamaskitchenkolhapur.in",
   "telephone": "+91-75585-32993",
   "servesCuisine": ["Indian", "Maharashtrian", "Home-style"],
-  "priceRange": "₹46 onwards",
+  "priceRange": "₹3,000–₹4,000 per month",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Status Apartment, Karande Mala",
@@ -33,7 +33,7 @@
     "postalCode": "416005",
     "addressCountry": "IN"
   },
-  "areaServed": ["Tarabai Park", "Kadamwadi", "Kasaba Bawada", "Ruikar Colony", "Sayaji Hotel area", "DYP City area"],
+  "areaServed": ["Alexa Park", "Sayaji Hotel area", "DYP City area", "Tarabai Park", "Kadamwadi", "Kasaba Bawada", "Ruikar Colony"],
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.7",
@@ -406,6 +406,41 @@
   @media(min-width:860px){.mobile-bar{display:none}}
   @media(max-width:859px){body{padding-bottom:0}}
 
+
+  /* ---------- Packages, specials & cart ---------- */
+  .grid-2{display:grid;gap:26px;max-width:920px;margin:0 auto}
+  @media(min-width:860px){.grid-2{grid-template-columns:repeat(2,1fr)}}
+  .plan-price{font-family:'Fraunces',Georgia,serif;font-size:44px;font-weight:700;line-height:1.05;margin:6px 0 4px;color:var(--cream)}
+  .plan-card.featured .plan-price{color:var(--green-900)}
+  .plan-price span{font-size:16px;font-weight:500;opacity:.75}
+  .specials{max-width:920px;margin:44px auto 0;background:rgba(250,246,238,.06);border:1px solid rgba(250,246,238,.18);border-radius:24px;padding:34px 32px}
+  .specials h3{color:var(--cream);font-size:24px;margin-bottom:20px;text-align:center}
+  .specials-grid{display:grid;gap:18px}
+  @media(min-width:760px){.specials-grid{grid-template-columns:repeat(3,1fr)}}
+  .special{background:rgba(250,246,238,.06);border:1px solid rgba(250,246,238,.14);border-radius:16px;padding:20px}
+  .special .day{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#e0b183}
+  .special strong{display:block;color:var(--cream);font-size:17px;margin:6px 0 4px}
+  .special p{color:#c3d0c6;font-size:14.5px}
+  .cart-wrap{max-width:920px;margin:44px auto 0;background:var(--cream);color:var(--ink);border-radius:24px;padding:36px 32px;box-shadow:var(--shadow-lg);text-align:left}
+  .cart-wrap h3{font-size:26px;margin-bottom:8px}
+  .cart-wrap>p{color:var(--muted);font-size:15.5px;margin-bottom:26px}
+  .cart-grid{display:grid;gap:20px}
+  @media(min-width:760px){.cart-grid{grid-template-columns:1fr 1fr}}
+  .field label{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--green-800);margin-bottom:9px}
+  .field input,.field select{width:100%;font:inherit;font-size:16px;padding:13px 15px;border:1.5px solid var(--line);border-radius:13px;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:2px solid var(--terra);outline-offset:1px;border-color:var(--terra)}
+  .choice-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .choice{position:relative}
+  .choice input{position:absolute;opacity:0;inset:0;cursor:pointer}
+  .choice span{display:block;text-align:center;padding:14px 10px;border:1.5px solid var(--line);border-radius:13px;background:#fff;font-weight:600;font-size:15px;cursor:pointer;transition:border-color .18s,background .18s,color .18s}
+  .choice span small{display:block;font-weight:500;color:var(--muted);font-size:13px;margin-top:2px}
+  .choice input:checked+span{border-color:var(--green-800);background:var(--green-100);color:var(--green-900)}
+  .choice input:focus-visible+span{outline:2px solid var(--terra);outline-offset:2px}
+  .cart-summary{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+  .cart-total small{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .cart-total .total{font-family:'Fraunces',Georgia,serif;font-size:36px;font-weight:700;color:var(--green-900);line-height:1.1}
+  .cart-note{margin-top:14px;color:var(--muted);font-size:14px}
+
   @media(prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     *{transition:none!important}
@@ -427,7 +462,8 @@
     <nav class="nav-links" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#menu">Menu</a>
-      <a href="#plans">Plans</a>
+      <a href="#plans">Packages</a>
+      <a href="#order">Order</a>
       <a href="#areas">Delivery Areas</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
@@ -449,13 +485,13 @@
       <div>
         <span class="hero-badge"><span class="dot">Kolhapur</span> Vegetarian &amp; Non-Vegetarian Tiffin Service</span>
         <h1>Home-style tiffin, <em>delivered fresh</em> in Kolhapur.</h1>
-        <p class="lead">Mama's Kitchen prepares wholesome, home-style meals every day for office professionals, students and families — with daily, weekly and monthly plans starting at just ₹46 per meal.</p>
+        <p class="lead">Mama's Kitchen prepares premium, home-style meals every day for office professionals and students — two meals a day from ₹3,000 a month, with Wednesday chicken, Friday anda biryani and Saturday specials.</p>
         <div class="hero-actions">
           <a class="btn btn-wa" href="https://wa.me/917558532993?text=Hello%20Mama%27s%20Kitchen%2C%20I%20would%20like%20to%20order%20a%20tiffin.%20Please%20share%20the%20plan%20details." target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.7 8.23 8.24 0 4.54-3.69 8.23-8.23 8.23zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
             Order on WhatsApp
           </a>
-          <a class="btn btn-outline" href="#plans">View Plans</a>
+          <a class="btn btn-outline" href="#plans">View Packages</a>
         </div>
         <div class="hero-trust">
           <span><span class="stars" aria-hidden="true">★★★★★</span> 4.7/5 on Google (26 reviews)</span>
@@ -514,10 +550,10 @@
           </ul>
           <div class="thali-price">
             <div>
-              <small>Meals starting at</small>
-              <div class="amount">₹46 <span>/ meal</span></div>
+              <small>Monthly packages from</small>
+              <div class="amount">₹3,000 <span>/ month</span></div>
             </div>
-            <a class="btn btn-light btn-sm" href="#plans">See Plans</a>
+            <a class="btn btn-light btn-sm" href="#order">Order Now</a>
           </div>
         </div>
         <div class="rating-chip">
@@ -542,8 +578,8 @@
           <div class="label">Customer Reviews</div>
         </div>
         <div class="stat">
-          <div class="value"><span>₹</span>46</div>
-          <div class="label">Meals Starting From</div>
+          <div class="value"><span>₹</span>3,000</div>
+          <div class="label">Packages From / Month</div>
         </div>
         <div class="stat">
           <div class="value">Veg <span>&amp;</span> Non-Veg</div>
@@ -562,7 +598,7 @@
         <span class="eyebrow">About Us</span>
         <h2>Real home food, for people away from home.</h2>
         <p>Mama's Kitchen (Mess) is a Kolhapur-based tiffin service serving fresh, home-style vegetarian and non-vegetarian meals. We cook the way food is made at home — simple, wholesome and full of flavour — so you never have to settle for outside food every day.</p>
-        <p>Whether you are an office professional, a student in a hostel or PG, or a family that needs a reliable daily meal, our flexible daily, weekly and monthly plans make good food effortless and affordable.</p>
+        <p>Whether you are an office professional, a student in a hostel or PG, or a family that needs a reliable daily meal, our Standard and Premium monthly packages make good food effortless — two fresh meals a day, sorted for the whole month.</p>
         <ul class="about-points">
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
@@ -574,7 +610,7 @@
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <span><strong>Honest pricing</strong> — complete meals starting at ₹46, with plans for every routine.</span>
+            <span><strong>Premium packages</strong> — Standard ₹3,000/month and Premium ₹4,000/month, two meals a day with weekly specials.</span>
           </li>
         </ul>
       </div>
@@ -583,8 +619,8 @@
         <div class="fact-row"><span class="k">Service</span><span class="v">Tiffin Service (Mess)</span></div>
         <div class="fact-row"><span class="k">Cuisine</span><span class="v">Home-Style Indian</span></div>
         <div class="fact-row"><span class="k">Options</span><span class="v">Vegetarian &amp; Non-Vegetarian</span></div>
-        <div class="fact-row"><span class="k">Plans</span><span class="v">Daily · Weekly · Monthly</span></div>
-        <div class="fact-row"><span class="k">Meals from</span><span class="v">₹46 per meal</span></div>
+        <div class="fact-row"><span class="k">Packages</span><span class="v">Standard · Premium (Monthly)</span></div>
+        <div class="fact-row"><span class="k">Packages from</span><span class="v">₹3,000 per month</span></div>
         <div class="fact-row"><span class="k">Google rating</span><span class="v">4.7/5 (26 reviews)</span></div>
         <div class="fact-row"><span class="k">Location</span><span class="v">Karande Mala, Kolhapur 416005</span></div>
       </div>
@@ -619,8 +655,8 @@
         <div class="icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/><path d="M7 15h4"/></svg>
         </div>
-        <h3>Honestly Priced</h3>
-        <p>Complete meals starting at ₹46 — a fraction of what daily outside food costs, with daily, weekly and monthly plans to suit your routine.</p>
+        <h3>Premium, Honestly Priced</h3>
+        <p>Two home-style meals a day from ₹3,000 a month — far less than daily outside food, with chicken, biryani and weekend specials included.</p>
       </div>
     </div>
   </div>
@@ -681,61 +717,132 @@
           <span class="pill-tag pill-both">Veg &amp; Non-Veg</span>
         </div>
         <h3>Non-Veg Options</h3>
-        <p>Non-vegetarian preparations are also available. Message us on WhatsApp for the current non-veg menu.</p>
+        <p>Wednesday dinner chicken and Friday anda biryani / anda curry — with paneer options for vegetarian customers.</p>
       </div>
     </div>
     <p class="menu-note">Want to know today's menu? <a href="https://wa.me/917558532993?text=Hello%20Mama%27s%20Kitchen%2C%20please%20share%20today%27s%20menu." target="_blank" rel="noopener">Ask us on WhatsApp</a> — we will be happy to share it.</p>
   </div>
 </section>
 
-<!-- ================= Plans ================= -->
+<!-- ================= Packages & Order ================= -->
 <section class="plans" id="plans">
   <div class="wrap">
     <div class="section-head center">
-      <span class="eyebrow">Meal Plans</span>
-      <h2>Flexible plans for every routine</h2>
-      <p>Meals start at ₹46. Choose the plan that fits your schedule — message us on WhatsApp for complete plan details and pricing for your area.</p>
+      <span class="eyebrow">Monthly Packages</span>
+      <h2>Premium tiffin packages, two meals a day</h2>
+      <p>Made for office professionals and students who want proper home food without cooking. Choose Standard or Premium, tell us veg or non-veg, and order on WhatsApp in one tap.</p>
     </div>
-    <div class="grid-3">
+    <div class="grid-2">
       <div class="plan-card">
-        <span class="plan-name">Daily</span>
-        <h3>Daily Plan</h3>
-        <p class="plan-desc">Perfect for trying us out, or for days when you simply need one good meal.</p>
+        <span class="plan-name">Standard</span>
+        <h3>Standard Package</h3>
+        <div class="plan-price">₹3,000 <span>/ month</span></div>
+        <p class="plan-desc">Two meals a day — a complete, balanced home-style thali for your everyday routine.</p>
         <ul class="plan-features">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Order a single day's tiffin</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Vegetarian or non-vegetarian</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Meals starting at ₹46</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No long-term commitment</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>2 chapatis, 1 sabzi, dal / curry / rassa and rice</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Wednesday dinner: chicken (veg option: paneer tikka / dal)</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Friday: anda biryani / anda curry (veg: paneer curry / biryani)</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Saturday dinner specials: pav bhaji, misal pav, puri bhaji or chole bhature</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Vegetarian and non-vegetarian preferences available</li>
         </ul>
-        <a class="btn btn-light" href="https://wa.me/917558532993?text=Hello%20Mama%27s%20Kitchen%2C%20I%20am%20interested%20in%20the%20Daily%20plan.%20Please%20share%20the%20details." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+        <button class="btn btn-light" type="button" data-select-package="standard">Select Standard — ₹3,000</button>
       </div>
       <div class="plan-card featured">
-        <span class="plan-badge">Most Flexible</span>
-        <span class="plan-name">Weekly</span>
-        <h3>Weekly Plan</h3>
-        <p class="plan-desc">A full week of home-style meals, sorted in one message. Ideal for working professionals and students.</p>
+        <span class="plan-badge">Premium</span>
+        <span class="plan-name">Premium</span>
+        <h3>Premium Package</h3>
+        <div class="plan-price">₹4,000 <span>/ month</span></div>
+        <p class="plan-desc">Two meals a day with a fuller thali and festive touches — our best package for office professionals.</p>
         <ul class="plan-features">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fresh tiffin through the week</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Vegetarian or non-vegetarian</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Seasonal menu variety</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Simple weekly routine</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>3 chapatis, 2 sabzi, dal and rice</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Same Wednesday, Friday and Saturday specials as Standard</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Salad, papad and loncha served occasionally</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Festival specials, including puran poli on festive occasions</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Vegetarian and non-vegetarian preferences available</li>
         </ul>
-        <a class="btn btn-primary" href="https://wa.me/917558532993?text=Hello%20Mama%27s%20Kitchen%2C%20I%20am%20interested%20in%20the%20Weekly%20plan.%20Please%20share%20the%20details." target="_blank" rel="noopener">Enquire on WhatsApp</a>
-      </div>
-      <div class="plan-card">
-        <span class="plan-name">Monthly</span>
-        <h3>Monthly Plan</h3>
-        <p class="plan-desc">Settle in for the month and let us take care of your daily meals, every single day.</p>
-        <ul class="plan-features">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Daily home-style tiffin for a month</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Vegetarian or non-vegetarian</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Best suited for hostels, PGs and offices</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>One less thing to think about daily</li>
-        </ul>
-        <a class="btn btn-light" href="https://wa.me/917558532993?text=Hello%20Mama%27s%20Kitchen%2C%20I%20am%20interested%20in%20the%20Monthly%20plan.%20Please%20share%20the%20details." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+        <button class="btn btn-primary" type="button" data-select-package="premium">Select Premium — ₹4,000</button>
       </div>
     </div>
-    <p class="plans-note">Meals start at <strong>₹46 per meal</strong>. For complete plan pricing and delivery details for your area, please message us on WhatsApp.</p>
+
+    <div class="specials">
+      <h3>Weekly Specials — included in both packages</h3>
+      <div class="specials-grid">
+        <div class="special"><span class="day">Wednesday Dinner</span><strong>Chicken</strong><p>Vegetarian option: paneer tikka or dal.</p></div>
+        <div class="special"><span class="day">Friday</span><strong>Anda Biryani / Anda Curry</strong><p>Vegetarian option: paneer curry or paneer biryani.</p></div>
+        <div class="special"><span class="day">Saturday Dinner</span><strong>Weekend Specials</strong><p>Sometimes pav bhaji, misal pav, puri bhaji or chole bhature.</p></div>
+      </div>
+    </div>
+
+    <div class="cart-wrap" id="order">
+      <h3>Order your package</h3>
+      <p>Select your package and preference. Tapping Order opens WhatsApp with your order ready to send — we confirm delivery details for your area before anything is finalised. Add-ons and custom diet non-veg meals are available on request; just mention them in the message.</p>
+      <form id="cart-form">
+        <div class="cart-grid">
+          <div class="field">
+            <label id="pkg-label">Package</label>
+            <div class="choice-row" role="radiogroup" aria-labelledby="pkg-label">
+              <label class="choice"><input type="radio" name="package" value="standard" checked><span>Standard<small>₹3,000 / month</small></span></label>
+              <label class="choice"><input type="radio" name="package" value="premium"><span>Premium<small>₹4,000 / month</small></span></label>
+            </div>
+          </div>
+          <div class="field">
+            <label id="pref-label">Preference</label>
+            <div class="choice-row" role="radiogroup" aria-labelledby="pref-label">
+              <label class="choice"><input type="radio" name="preference" value="Non-Veg" checked><span>Non-Veg<small>Chicken Wed, anda Fri</small></span></label>
+              <label class="choice"><input type="radio" name="preference" value="Veg"><span>Veg<small>Paneer options</small></span></label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="months">Duration (months)</label>
+            <select id="months" name="months">
+              <option value="1" selected>1 month</option>
+              <option value="2">2 months</option>
+              <option value="3">3 months</option>
+              <option value="6">6 months</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="quantity">Number of tiffins</label>
+            <select id="quantity" name="quantity">
+              <option value="1" selected>1 tiffin</option>
+              <option value="2">2 tiffins</option>
+              <option value="3">3 tiffins</option>
+              <option value="4">4 tiffins</option>
+              <option value="5">5 tiffins</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="customer-name">Your name (optional)</label>
+            <input id="customer-name" name="customer-name" type="text" autocomplete="name" placeholder="e.g. Rahul Patil">
+          </div>
+          <div class="field">
+            <label for="customer-area">Your area (optional)</label>
+            <input id="customer-area" name="customer-area" type="text" list="areas-list" placeholder="e.g. Alexa Park">
+            <datalist id="areas-list">
+              <option value="Alexa Park"></option>
+              <option value="Sayaji Hotel area"></option>
+              <option value="DYP City area"></option>
+              <option value="Tarabai Park"></option>
+              <option value="Kadamwadi"></option>
+              <option value="Kasaba Bawada"></option>
+              <option value="Ruikar Colony"></option>
+            </datalist>
+          </div>
+        </div>
+        <div class="cart-summary">
+          <div class="cart-total">
+            <small id="cart-summary-label">Standard · Non-Veg · 1 month · 1 tiffin</small>
+            <div class="total" id="cart-total">₹3,000</div>
+          </div>
+          <button class="btn btn-wa" type="submit">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.7 8.23 8.24 0 4.54-3.69 8.23-8.23 8.23zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+            Order on WhatsApp
+          </button>
+        </div>
+        <p class="cart-note">Package price shown above. Delivery details for your area are confirmed on WhatsApp before your order is finalised.</p>
+      </form>
+    </div>
+    <p class="plans-note">Add-ons and <strong>custom diet non-veg meals</strong> are available on request — ask us on WhatsApp.</p>
   </div>
 </section>
 
@@ -749,8 +856,8 @@
     <div class="steps">
       <div class="step">
         <div class="num">1</div>
-        <h3>Choose Your Plan</h3>
-        <p>Message us on WhatsApp, tell us your area and whether you prefer vegetarian or non-vegetarian, and pick a daily, weekly or monthly plan.</p>
+        <h3>Choose Your Package</h3>
+        <p>Choose Standard (₹3,000/month) or Premium (₹4,000/month) above, select veg or non-veg, and tap Order — your order opens ready-made in WhatsApp.</p>
       </div>
       <div class="step">
         <div class="num">2</div>
@@ -775,6 +882,7 @@
       <p>We deliver to homes, offices, hostels and PGs in the following areas and nearby locations.</p>
     </div>
     <div class="area-chips">
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Alexa Park</span>
       <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Tarabai Park</span>
       <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Kadamwadi</span>
       <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Kasaba Bawada</span>
@@ -799,25 +907,25 @@
         <summary>How do I place an order?
           <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
         </summary>
-        <p class="answer">Simply message us on <a href="https://wa.me/917558532993?text=Hello%20Mama%27s%20Kitchen%2C%20I%20would%20like%20to%20order%20a%20tiffin." target="_blank" rel="noopener">WhatsApp at 075585 32993</a> or call us. Tell us your name, your area, whether you prefer vegetarian or non-vegetarian, and the plan you are interested in — we will take it from there.</p>
+        <p class="answer">Choose your package in the <a href="#order">order section</a> above and tap Order on WhatsApp, or simply message us on <a href="https://wa.me/917558532993?text=Hello%20Mama%27s%20Kitchen%2C%20I%20would%20like%20to%20order%20a%20tiffin." target="_blank" rel="noopener">WhatsApp at 075585 32993</a> or call us. Tell us your name, your area, whether you prefer vegetarian or non-vegetarian, and the plan you are interested in — we will take it from there.</p>
       </details>
       <details>
-        <summary>What plans do you offer, and what do they cost?
+        <summary>What packages do you offer, and what do they cost?
           <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
         </summary>
-        <p class="answer">We offer daily, weekly and monthly plans, with meals starting at ₹46 per meal. Complete plan pricing depends on the plan and your delivery area, so please message us on WhatsApp for the exact details.</p>
+        <p class="answer">Standard is ₹3,000/month (2 chapatis, 1 sabzi, dal/curry/rassa and rice, two meals a day) and Premium is ₹4,000/month (3 chapatis, 2 sabzi, dal and rice, salad/papad/loncha occasionally and festival specials). Both include Wednesday chicken, Friday anda biryani/anda curry and Saturday dinner specials, with paneer options for vegetarian customers. Add-ons and custom diet non-veg meals are available on request.</p>
       </details>
       <details>
         <summary>Do you offer both vegetarian and non-vegetarian meals?
           <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
         </summary>
-        <p class="answer">Yes. Our regular thali includes chapati or bhakri, dal, seasonal sabzi, rice and salad, and non-vegetarian options are also available. Message us on WhatsApp for the current non-veg menu.</p>
+        <p class="answer">Yes. Wednesday dinner is chicken and Friday is anda biryani / anda curry, with paneer tikka, paneer curry or paneer biryani options for vegetarian customers. Saturday dinner sometimes features pav bhaji, misal pav, puri bhaji or chole bhature.</p>
       </details>
       <details>
         <summary>Which areas do you deliver to?
           <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
         </summary>
-        <p class="answer">We currently serve Tarabai Park, Kadamwadi, Kasaba Bawada, Ruikar Colony, the Sayaji Hotel area, the DYP City area and nearby locations in Kolhapur. If your area is not listed, message us on WhatsApp and we will confirm whether we can deliver to you.</p>
+        <p class="answer">We currently serve Alexa Park, the Sayaji Hotel area, the DYP City area, Tarabai Park, Kadamwadi, Kasaba Bawada, Ruikar Colony and nearby locations in Kolhapur. If your area is not listed, message us on WhatsApp and we will confirm whether we can deliver to you.</p>
       </details>
       <details>
         <summary>What are your delivery timings and charges?
@@ -895,14 +1003,15 @@
             <small>Tiffin Service · Kolhapur</small>
           </span>
         </a>
-        <p>Fresh, home-style vegetarian and non-vegetarian tiffin meals in Kolhapur, with daily, weekly and monthly plans starting at ₹46 per meal.</p>
+        <p>Premium home-style vegetarian and non-vegetarian tiffin packages in Kolhapur — Standard ₹3,000/month and Premium ₹4,000/month, two meals a day.</p>
       </div>
       <div>
         <h4>Explore</h4>
         <ul class="footer-links">
           <li><a href="#about">About Us</a></li>
           <li><a href="#menu">Our Menu</a></li>
-          <li><a href="#plans">Meal Plans</a></li>
+          <li><a href="#plans">Packages</a></li>
+          <li><a href="#order">Order</a></li>
           <li><a href="#areas">Delivery Areas</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
@@ -936,5 +1045,55 @@
   </a>
 </div>
 
+
+<script>
+(function(){
+  var PRICES={standard:3000,premium:4000};
+  var NAMES={standard:'Standard',premium:'Premium'};
+  var form=document.getElementById('cart-form');
+  if(!form)return;
+  var totalEl=document.getElementById('cart-total');
+  var labelEl=document.getElementById('cart-summary-label');
+  function val(name){var el=form.querySelector('input[name="'+name+'"]:checked');return el?el.value:'';}
+  function fmt(n){return '₹'+n.toLocaleString('en-IN');}
+  function update(){
+    var pkg=val('package')||'standard', pref=val('preference')||'Non-Veg';
+    var months=parseInt(document.getElementById('months').value,10)||1;
+    var qty=parseInt(document.getElementById('quantity').value,10)||1;
+    var total=PRICES[pkg]*months*qty;
+    totalEl.textContent=fmt(total);
+    labelEl.textContent=NAMES[pkg]+' · '+pref+' · '+months+(months===1?' month':' months')+' · '+qty+(qty===1?' tiffin':' tiffins');
+    return {pkg:pkg,pref:pref,months:months,qty:qty,total:total};
+  }
+  form.addEventListener('change',update);
+  document.querySelectorAll('[data-select-package]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var radio=form.querySelector('input[name="package"][value="'+btn.getAttribute('data-select-package')+'"]');
+      if(radio){radio.checked=true;update();}
+      document.getElementById('order').scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var o=update();
+    var name=document.getElementById('customer-name').value.trim();
+    var area=document.getElementById('customer-area').value.trim();
+    var lines=[
+      "Hello Mama's Kitchen, I would like to order a tiffin package.",
+      '',
+      'Package: '+NAMES[o.pkg]+' ('+fmt(PRICES[o.pkg])+'/month, two meals a day)',
+      'Preference: '+o.pref,
+      'Duration: '+o.months+(o.months===1?' month':' months'),
+      'Number of tiffins: '+o.qty,
+      'Total package price: '+fmt(o.total)
+    ];
+    if(name)lines.push('Name: '+name);
+    if(area)lines.push('Area: '+area);
+    lines.push('','Please confirm delivery details for my area. Thank you!');
+    window.open('https://wa.me/917558532993?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+  });
+  update();
+})();
+</script>
 </body>
 </html>
